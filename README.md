@@ -26,7 +26,7 @@ Store pages, if the button opens one instead of installing directly:
 ## Install
 
 ```sh
-dsh plugin --profile web add https://github.com/github-yousen/dsh-workbuddy-browser/releases/download/v1.2.0/dsh-workbuddy-browser-1.2.0.tgz
+dsh plugin --profile web add https://github.com/github-yousen/dsh-workbuddy-browser/releases/download/v1.2.1/dsh-workbuddy-browser-1.2.1.tgz
 ```
 
 Or install straight from source:
